@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Daniel Polubiński</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0f0f12;
+    color:white;
+    overflow-x:hidden;
+}
+
+header{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:40px;
+    background:linear-gradient(to bottom,#0f0f12,#15151d);
+}
+
+.hero{
+    max-width:1200px;
+    display:flex;
+    gap:60px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.profile-img{
+    width:320px;
+    border-radius:30px;
+    border:3px solid #00e5ff;
+    box-shadow:0 0 40px rgba(0,229,255,0.4);
+}
+
+.hero-text h1{
+    font-size:70px;
+    margin-bottom:10px;
+}
+
+.hero-text h2{
+    color:#00e5ff;
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+.hero-text p{
+    font-size:20px;
+    line-height:1.8;
+    color:#d0d0d0;
+    max-width:650px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:16px 35px;
+    background:#00e5ff;
+    color:black;
+    text-decoration:none;
+    border-radius:14px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+section{
+    padding:100px 10%;
+}
+
+.section-title{
+    font-size:48px;
+    margin-bottom:50px;
+    color:#00e5ff;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#181820;
+    padding:40px;
+    border-radius:25px;
+    transition:0.3s;
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px rgba(0,229,255,0.2);
+}
+
+.card h3{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#b5b5b5;
+}
+
+.discord{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.discord img{
+    width:400px;
+    border-radius:25px;
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+.discord-text{
+    max-width:600px;
+}
+
+.discord-text p{
+    margin-top:20px;
+    line-height:1.9;
+    color:#d2d2d2;
+    font-size:19px;
+}
+
+footer{
+    padding:40px;
+    text-align:center;
+    color:#777;
+    border-top:1px solid rgba(255,255,255,0.08);
+}
+
+.glow{
+    color:#00e5ff;
+}
+
+@media(max-width:900px){
+
+.hero-text h1{
+    font-size:45px;
+}
+
+.profile-img{
+    width:100%;
+    max-width:320px;
+}
+
+.discord img{
+    width:100%;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="hero">
+
+<img class="profile-img" src="tiktok-profile.png" alt="Daniel">
+
+<div class="hero-text">
+<h1>Daniel Polubiński</h1>
+<h2>Daniil Ishchuk</h2>
+
+<p>
+Jestem polskim freelancerem oraz twórcą społeczności związanej z samorozwojem.
+W bardzo krótkim czasie zbudowałem dużą społeczność na TikToku i zdobyłem tysiące obserwujących.
+Prowadzę również własny serwer Discord, gdzie uczę ludzi pewności siebie,
+rozwoju osobistego i motywacji.
+</p>
+
+<a href="https://discord.gg/qHTDwmjh8W" class="btn" target="_blank">
+Dołącz do Discorda
+</a>
+
+</div>
+</div>
+</header>
+
+<section>
+
+<h2 class="section-title">Moje Statystyki</h2>
+
+<div class="stats">
+
+<div class="card">
+<h3>114K+</h3>
+<p>Polubień na TikToku</p>
+</div>
+
+<div class="card">
+<h3>2393+</h3>
+<p>Obserwujących</p>
+</div>
+
+<div class="card">
+<h3>600+</h3>
+<p>Członków Discorda</p>
+</div>
+
+<div class="card">
+<h3>2025</h3>
+<p>Start społeczności</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Społeczność Discord</h2>
+
+<div class="discord">
+
+<img src="discord-server.png" alt="Discord">
+
+<div class="discord-text">
+
+<p>
+Mój serwer Discord <span class="glow">POLSKA CZARNA PIEGÓŁKA</span>
+to miejsce stworzone dla osób,
+które chcą rozwijać siebie i swoje życie.
+</p>
+
+<p>
+Znajdziesz tam porady dotyczące samorozwoju,
+mentalności, relacji oraz budowania pewności siebie.
+Społeczność rozwija się bardzo szybko i liczy już ponad 600 aktywnych członków.
+</p>
+
+<p>
+Dzięki TikTokowi udało mi się zdobyć dużą popularność
+i zbudować silną społeczność ludzi,
+którzy chcą stawać się lepszą wersją siebie.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2025 Daniel Polubiński / Daniil Ishchuk
+</footer>
+
+</body>
+</html>
